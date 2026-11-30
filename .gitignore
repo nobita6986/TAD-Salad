@@ -1,0 +1,23 @@
+# WordPress sensitive config & local tooling
+wp-config.php
+wp-cli.phar
+
+# Logs & temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python / build artifacts
+__pycache__/
+*.pyc
+node_modules/

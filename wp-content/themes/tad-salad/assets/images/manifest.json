@@ -1,0 +1,162 @@
+{
+  "brand": {
+    "logo-tad.png": {
+      "size": [
+        560,
+        307
+      ],
+      "bytes": 133157
+    },
+    "favicon-tad.png": {
+      "size": [
+        512,
+        512
+      ],
+      "bytes": 100571
+    }
+  },
+  "plates": {
+    "plate-01-vuon-xanh.png": {
+      "slug": "salad-vuon-xanh",
+      "title": "Salad Vườn Xanh",
+      "source": "demo-theme-asset (salad.png)"
+    },
+    "plate-02-bo-hat-rang.png": {
+      "slug": "salad-bo-hat-rang",
+      "title": "Salad Bơ Hạt Rang",
+      "source": "demo-theme-asset (salad-avocado.png)"
+    },
+    "plate-03-xoai-nhiet-doi.png": {
+      "slug": "salad-xoai-nhiet-doi",
+      "title": "Salad Xoài Nhiệt Đới",
+      "source": "demo-theme-asset (salad-mango.png)"
+    },
+    "plate-04-mua-he-detox.png": {
+      "slug": "salad-mua-he-detox",
+      "title": "Salad Mùa Hè Detox",
+      "source_title": "File:Healthy Vegan Buddha Bowl.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Healthy_Vegan_Buddha_Bowl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0"
+    },
+    "plate-05-ca-hoi-ap-chao.png": {
+      "slug": "salad-ca-hoi-ap-chao",
+      "title": "Salad Cá Hồi Áp Chảo Măng Tây",
+      "source_title": "File:Green goddess salad with salmon - Cambridge, MA.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Green_goddess_salad_with_salmon_-_Cambridge%2C_MA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0"
+    },
+    "plate-06-tom-hap-bo-chanh.png": {
+      "slug": "salad-tom-hap-bo-chanh",
+      "title": "Salad Tôm Hấp Bơ Chanh",
+      "source_title": "File:Shrimp and Avocado Salad.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Shrimp_and_Avocado_Salad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0"
+    },
+    "plate-07-thit-cua-trung.png": {
+      "slug": "salad-thit-cua-trung",
+      "title": "Salad Thịt Cua & Trứng Chần",
+      "source_title": "File:Kale & Poached Eggs Salad (8733071700).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Kale_%26_Poached_Eggs_Salad_%288733071700%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0"
+    },
+    "plate-08-muc-sot-cam.png": {
+      "slug": "salad-muc-sot-cam",
+      "title": "Salad Mực Tươi Sốt Cam",
+      "source_title": "File:Insalata di calamari e gamberetti.JPG",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Insalata_di_calamari_e_gamberetti.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 3.0"
+    },
+    "plate-09-olivier.png": {
+      "slug": "salad-olivier",
+      "title": "Salad Olivier Truyền Thống",
+      "source_title": "File:Салат Оливье 01.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/%D0%A1%D0%B0%D0%BB%D0%B0%D1%82_%D0%9E%D0%BB%D0%B8%D0%B2%D1%8C%D0%B5_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 4.0"
+    },
+    "plate-10-vinegret-cu-den.png": {
+      "slug": "salad-vinegret-cu-den",
+      "title": "Salad Vinegret Củ Dền Detox",
+      "source_title": "File:Винигрет-1359289780 56.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/%D0%92%D0%B8%D0%BD%D0%B8%D0%B3%D1%80%D0%B5%D1%82-1359289780_56.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 4.0"
+    },
+    "plate-11-uc-ga-mat-ong.png": {
+      "slug": "salad-uc-ga-mat-ong",
+      "title": "Salad Ức Gà Nướng Mật Ong",
+      "source_title": "File:Caesar Salad & Grilled Chicken (30548011308).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Caesar_Salad_%26_Grilled_Chicken_%2830548011308%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.0"
+    },
+    "plate-12-ca-hoi-sot-cam.png": {
+      "slug": "salad-ca-hoi-sot-cam",
+      "title": "Salad Cá Hồi Sốt Cam Ngũ Vị",
+      "source_title": "File:Salad with blackened salmon, watermelon radish, pine nuts, fennel crystals, etc - San Francisco, CA.jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Salad_with_blackened_salmon%2C_watermelon_radish%2C_pine_nuts%2C_fennel_crystals%2C_etc_-_San_Francisco%2C_CA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0"
+    }
+  },
+  "blog": {
+    "blog/blog-01.jpg": {
+      "slug": "bi-quyet-tron-salad-giam-can-khong-bi-ngan",
+      "source_title": "File:Fresh Salad (Unsplash).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Fresh_Salad_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0"
+    },
+    "blog/blog-02.jpg": {
+      "slug": "5-cong-thuc-sot-salad-it-calo-de-lam-tai-nha",
+      "source_title": "File:Salad Bowl (Unsplash).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Salad_Bowl_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0"
+    },
+    "blog/blog-03.jpg": {
+      "slug": "eat-clean-7-ngay-cho-dan-van-phong-da-nang",
+      "source_title": "File:Eating Healthy (Unsplash).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Eating_Healthy_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0"
+    },
+    "blog/blog-04.jpg": {
+      "slug": "cach-tinh-calo-va-macro-trong-mot-phan-salad",
+      "source_title": "File:Salad for dinner (Unsplash).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Salad_for_dinner_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0"
+    },
+    "blog/blog-05.jpg": {
+      "slug": "chon-rau-thuy-canh-va-cach-so-che-giu-tron-vitamin",
+      "source_title": "File:Fresh Vegetable Produce (Unsplash).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Fresh_Vegetable_Produce_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0"
+    },
+    "blog/blog-06.jpg": {
+      "slug": "nen-an-salad-truoc-hay-sau-khi-tap-gym-yoga",
+      "source_title": "File:Healthy salad bowl (42231145040).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Healthy_salad_bowl_%2842231145040%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY 2.0"
+    },
+    "blog/blog-07.jpg": {
+      "slug": "detox-nhe-nhang-sau-nhung-buoi-tiec-cuoi-tuan",
+      "source_title": "File:Healthy Lentil Salad (Unsplash).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Healthy_Lentil_Salad_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0"
+    },
+    "blog/blog-08.jpg": {
+      "slug": "goi-y-dat-tiec-salad-eat-clean-cho-van-phong-da-nang",
+      "source_title": "File:Budapest, Hungary (Unsplash oNsoDBAxybs).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Budapest%2C_Hungary_%28Unsplash_oNsoDBAxybs%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0"
+    }
+  },
+  "editorial": {
+    "about-kitchen.jpg": {
+      "slug": "page-gioi-thieu",
+      "source_title": "File:Vegetable Salad (Unsplash).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Vegetable_Salad_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC0"
+    },
+    "catering-salad.jpg": {
+      "slug": "catering-banner",
+      "source_title": "File:Avocado, Shrimp, and Mango Salad (16199246763).jpg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Avocado%2C_Shrimp%2C_and_Mango_Salad_%2816199246763%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "CC BY-SA 2.0"
+    }
+  }
+}
