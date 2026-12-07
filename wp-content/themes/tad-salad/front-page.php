@@ -74,7 +74,7 @@ $blog_posts = get_posts(
 	<section class="menu-section" id="thuc-don" aria-label="Chọn món ăn">
 		<div class="menu-heading">
 			<h2>Hôm nay, bạn muốn <b>thưởng thức gì?</b></h2>
-			<span class="menu-counter" id="counter" aria-live="polite"><?php echo esc_html( sprintf( 'TRANG 01 / %02d', max( 1, (int) ceil( count( $tad_dishes ) / 4 ) ) ) ); ?></span>
+			<span class="menu-counter" id="counter" aria-live="polite"><?php echo esc_html( sprintf( 'TRANG 01 / %02d', max( 1, (int) ceil( count( $tad_dishes ) / 12 ) ) ) ); ?></span>
 		</div>
 		<div class="carousel">
 			<button class="arrow-button" id="previous" type="button" aria-label="Trang menu trước">

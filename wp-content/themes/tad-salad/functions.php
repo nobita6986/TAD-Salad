@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'TAD_SALAD_VERSION', '1.2.0' );
+define( 'TAD_SALAD_VERSION', '1.3.0' );
 
 require_once get_template_directory() . '/inc/template-helpers.php';
 require_once get_template_directory() . '/inc/cpt-orders.php';

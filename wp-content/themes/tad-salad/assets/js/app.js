@@ -336,7 +336,7 @@
       return;
     }
 
-    const PAGE_SIZE = 4;
+    const PAGE_SIZE = 12;
     const PAGE_COUNT = Math.ceil(dishes.length / PAGE_SIZE);
     let selectedDishIndex = 0;
     let menuPage = 0;
@@ -452,15 +452,17 @@
         track.append(outgoing);
 
         const distance = track.getBoundingClientRect().width + 16;
-        const speed = 1.2;
-        const stagger = 65 / speed;
-        const exitDuration = 620 / speed;
-        const entryDuration = 680 / speed;
-        const entryStart = exitDuration + (oldCards.length - 1) * stagger;
+        const speed = 1.25;
+        const stagger = 48 / speed;
+        const exitDuration = 480 / speed;
+        const entryDuration = 540 / speed;
+        const cols = Math.min(4, Math.max(1, Math.round(track.getBoundingClientRect().width / Math.max(1, oldCards[0]?.getBoundingClientRect().width || 240))));
+        const entryStart = exitDuration + (cols - 1) * stagger;
 
         const slide = (elements, entering) =>
           elements.map((el, i) => {
-            const order = sign > 0 ? i : elements.length - 1 - i;
+            const col = i % cols;
+            const order = sign > 0 ? col : cols - 1 - col;
             const animation = el.animate(
               [
                 { transform: `translateX(${entering ? sign * distance : 0}px)` },
@@ -564,8 +566,11 @@
       if (i < 0 || !cards.length) return;
 
       let target;
+      const cols = window.innerWidth <= 600 ? 2 : 4;
       if (e.key === "ArrowRight") target = (i + 1) % cards.length;
       if (e.key === "ArrowLeft") target = (i + cards.length - 1) % cards.length;
+      if (e.key === "ArrowDown") target = Math.min(cards.length - 1, i + cols);
+      if (e.key === "ArrowUp") target = Math.max(0, i - cols);
       if (e.key === "Home") target = 0;
       if (e.key === "End") target = cards.length - 1;
 
@@ -1147,10 +1152,31 @@
     });
   }
 
+  /* ========================================================================
+     7. Single Article Share / Copy Link Button
+     ======================================================================== */
+  function initCopyLinkButtons() {
+    const copyBtn = document.getElementById("tad-copy-link");
+    if (!copyBtn) return;
+    const defaultText = copyBtn.textContent;
+    copyBtn.addEventListener("click", () => {
+      const url = copyBtn.dataset.url || window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(() => {
+          copyBtn.textContent = "✓ Đã sao chép liên kết!";
+          setTimeout(() => {
+            copyBtn.textContent = defaultText;
+          }, 2200);
+        });
+      }
+    });
+  }
+
   initSkinSwitcher();
   initDrawer();
   initRotatingTable();
   initCatalogPage();
   initSingleProductMedia();
   initOrderForms();
+  initCopyLinkButtons();
 })();

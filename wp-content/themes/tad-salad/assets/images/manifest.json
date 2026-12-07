@@ -153,6 +153,18 @@
       "title": "Salad Đậu Hũ Nướng & Bắp Cải Tím",
       "source": "ai-studio-rendered-overhead",
       "license": "TAD-Salad exclusive asset"
+    },
+    "plate-23-ca-hoi-xong-khoi.png": {
+      "slug": "salad-ca-hoi-xong-khoi",
+      "title": "Salad Cá Hồi Xông Khói & Kem Phô Mai",
+      "source": "ai-studio-rendered-overhead",
+      "license": "TAD-Salad exclusive asset"
+    },
+    "plate-24-bo-tao-xanh.png": {
+      "slug": "salad-bo-tao-xanh-detox",
+      "title": "Salad Bơ Táo Xanh & Cần Tây Detox",
+      "source": "ai-studio-rendered-overhead",
+      "license": "TAD-Salad exclusive asset"
     }
   },
   "blog": {
@@ -268,6 +280,16 @@
     "plates-life/life-22-dau-hu-bap-cai.jpg": {
       "slug": "salad-dau-hu-bap-cai-tim",
       "title": "Salad Đậu Hũ Nướng & Bắp Cải Tím — Ảnh thực tế",
+      "source": "ai-studio-rendered-overhead"
+    },
+    "plates-life/life-23-ca-hoi-xong-khoi.jpg": {
+      "slug": "salad-ca-hoi-xong-khoi",
+      "title": "Salad Cá Hồi Xông Khói & Kem Phô Mai — Ảnh thực tế",
+      "source": "ai-studio-rendered-overhead"
+    },
+    "plates-life/life-24-bo-tao-xanh.jpg": {
+      "slug": "salad-bo-tao-xanh-detox",
+      "title": "Salad Bơ Táo Xanh & Cần Tây Detox — Ảnh thực tế",
       "source": "ai-studio-rendered-overhead"
     }
   }

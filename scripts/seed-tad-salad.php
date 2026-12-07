@@ -98,7 +98,7 @@ if ( $favicon_id > 0 ) {
 update_option( 'blogname', 'TAD Salad — Detox Delish Express' );
 update_option( 'blogdescription', 'Salad Giảm Cân & Eat Clean Đà Nẵng' );
 
-WP_CLI::log( '2. Cleaning legacy tad_dish posts & seeding tad_product_cat + 22 tad_product items (Liên hệ pricing)...' );
+WP_CLI::log( '2. Cleaning legacy tad_dish posts & seeding tad_product_cat + 24 tad_product items (Liên hệ pricing)...' );
 $legacy_dishes = get_posts(
 	array(
 		'post_type'      => 'tad_dish',
@@ -496,6 +496,38 @@ $dishes_seed = array(
 		'tags'          => 'Đậu hũ áp chảo, Bắp cải tím, Sốt mè rang',
 		'features'      => "Đậu hũ non áp chảo vỏ mè vàng giòn\nBắp cải tím Đà Lạt thái sợi giòn ngọt\nĐậu nành Edamame Nhật giàu đạm thực vật\nSốt mè rang thủ công ít béo thơm bùi",
 		'description'   => 'Lựa chọn thuần chay nhẹ bụng từ đậu hũ áp chảo phủ mè, bắp cải tím giòn rụm, đậu edamame và sốt mè rang thủ công béo bùi tự nhiên.',
+	),
+	array(
+		'slug'          => 'salad-ca-hoi-xong-khoi',
+		'title'         => 'Salad Cá Hồi Xông Khói & Kem Phô Mai',
+		'cat'           => 'salad-hai-san',
+		'subtitle'      => 'Mềm mượt & chuẩn vị Bắc Âu',
+		'price_display' => 'Liên hệ',
+		'price_unit'    => 'phần (370g)',
+		'time'          => '10–12 phút',
+		'calories'      => '385 kcal',
+		'serving'       => '1 phần (370g)',
+		'plate'         => 'plates/plate-23-ca-hoi-xong-khoi.png',
+		'lifestyle'     => 'plates-life/life-23-ca-hoi-xong-khoi.jpg',
+		'tags'          => 'Cá hồi xông khói, Kem phô mai, Quả bơ',
+		'features'      => "Cá hồi Na Uy xông khói lạnh thái lát mỏng\nKem phô mai ít béo & Nụ bạch hoa capers\nQuả bơ sáp & Xà lách thủy canh\nRau thì là tươi & Chanh vàng hữu cơ",
+		'description'   => 'Những lát cá hồi Na Uy xông khói mềm mượt kết hợp kem phô mai ít béo, nụ bạch hoa, bơ sáp và rau thì là tươi tạo nên hương vị Bắc Âu tinh tế.',
+	),
+	array(
+		'slug'          => 'salad-bo-tao-xanh-detox',
+		'title'         => 'Salad Bơ Táo Xanh & Cần Tây Detox',
+		'cat'           => 'salad-giam-can',
+		'subtitle'      => 'Giòn thanh & giữ dáng',
+		'price_display' => 'Liên hệ',
+		'price_unit'    => 'phần (350g)',
+		'time'          => '10–12 phút',
+		'calories'      => '275 kcal',
+		'serving'       => '1 phần (350g)',
+		'plate'         => 'plates/plate-24-bo-tao-xanh.png',
+		'lifestyle'     => 'plates-life/life-24-bo-tao-xanh.jpg',
+		'tags'          => 'Táo xanh giòn, Cần tây, Óc chó rang',
+		'features'      => "Táo xanh Granny Smith giòn chua thanh\nCần tây hữu cơ thái lát hỗ trợ thanh lọc\nQuả bơ sáp & Hạt óc chó rang giòn\nCải bó xôi non & Sốt mật ong chanh vàng",
+		'description'   => 'Công thức detox giòn mát từ táo xanh, cần tây hữu cơ, quả bơ sáp và hạt óc chó rang, phủ sốt mật ong chanh vàng nhẹ dịu cho vóc dáng thon gọn.',
 	),
 );
 
@@ -929,4 +961,4 @@ tad_seed_import_image( $images_dir . '/about-kitchen.jpg', 'Bếp TAD Salad Đà
 tad_seed_import_image( $images_dir . '/catering-salad.jpg', 'Đặt tiệc TAD Salad Đà Nẵng', 'tad_catering_banner' );
 
 flush_rewrite_rules();
-WP_CLI::success( sprintf( 'TAD Salad content seeded idempotently (%d tad_product items, %d blog posts, 5 pages, menus, logo & favicon).', count( $dishes_seed ), count( $blog_posts_seed ) ) );
+WP_CLI::success( sprintf( 'TAD Salad content seeded idempotently (%d tad_product items, %d blog posts, 5 pages, menus, logo & favicon).', count( $dishes_seed ), count( $blog_posts ) ) );
