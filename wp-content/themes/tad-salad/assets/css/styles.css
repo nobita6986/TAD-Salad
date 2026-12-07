@@ -2583,3 +2583,510 @@ body.dish-open .table-wheel {
     backdrop-filter: blur(0px);
   }
 }
+
+/* ==========================================================================
+   TAD Salad v1.2 — 5-Palette UI Skin Switcher (matching tananhduong-web)
+   ========================================================================== */
+
+:root,
+html[data-skin="tad"] {
+  --skin-primary: #166534;
+  --skin-navy: #0f291a;
+  --skin-accent: #d97706;
+  --skin-tint: #f0fdf4;
+  --skin-tint-strong: #dcfce7;
+  --skin-border-soft: #bbf7d0;
+  --paper: #f5f1e8;
+  --paper-glow: #fffdf7;
+  --paper-surface: #fdfaf3;
+  --paper-card: rgba(255, 253, 247, 0.72);
+  --paper-soft: #f6f2e9;
+  --paper-muted: #eee8dc;
+  --paper-active: #eae1cf;
+  --ink: #30372f;
+  --ink-muted: #6f6e60;
+  --orange: #927044;
+  --orange-deep: #705b3e;
+  --sage: #166534;
+  --sage-deep: #0f291a;
+  --sage-soft: rgba(22, 101, 52, 0.1);
+  --border-warm: #e2dbce;
+  --border-strong: #d9cebc;
+  --btn-bg: #166534;
+  --btn-hover: #0f4c27;
+  --btn-shadow: rgba(22, 101, 52, 0.18);
+}
+
+html[data-skin="ocean"] {
+  --skin-primary: #0369a1;
+  --skin-navy: #0c2d48;
+  --skin-accent: #0d9488;
+  --skin-tint: #f0f9ff;
+  --skin-tint-strong: #e0f2fe;
+  --skin-border-soft: #bae6fd;
+  --paper: #edf5fb;
+  --paper-glow: #fafdff;
+  --paper-surface: #f7fbff;
+  --paper-card: rgba(255, 255, 255, 0.8);
+  --paper-soft: #eaf4fc;
+  --paper-muted: #dfeffa;
+  --paper-active: #d7ecfa;
+  --ink: #0f2940;
+  --ink-muted: #4b657d;
+  --orange: #0369a1;
+  --orange-deep: #075985;
+  --sage: #0d9488;
+  --sage-deep: #0c4a6e;
+  --sage-soft: rgba(3, 105, 161, 0.1);
+  --border-warm: #cfe4f5;
+  --border-strong: #b8d8f0;
+  --btn-bg: #0369a1;
+  --btn-hover: #0c4a6e;
+  --btn-shadow: rgba(3, 105, 161, 0.2);
+}
+
+html[data-skin="charcoal"] {
+  --skin-primary: #27272a;
+  --skin-navy: #111827;
+  --skin-accent: #c2410c;
+  --skin-tint: #f5f5f4;
+  --skin-tint-strong: #e7e5e4;
+  --skin-border-soft: #d6d3d1;
+  --paper: #f2f0ec;
+  --paper-glow: #fcfbfa;
+  --paper-surface: #faf9f7;
+  --paper-card: rgba(255, 255, 255, 0.78);
+  --paper-soft: #f0eeea;
+  --paper-muted: #e6e3dd;
+  --paper-active: #e2ddd5;
+  --ink: #18181b;
+  --ink-muted: #52525b;
+  --orange: #c2410c;
+  --orange-deep: #9a3412;
+  --sage: #27272a;
+  --sage-deep: #111827;
+  --sage-soft: rgba(194, 65, 12, 0.1);
+  --border-warm: #dfdcd6;
+  --border-strong: #cdc8bf;
+  --btn-bg: #27272a;
+  --btn-hover: #c2410c;
+  --btn-shadow: rgba(24, 24, 27, 0.18);
+}
+
+html[data-skin="royal"] {
+  --skin-primary: #3730a3;
+  --skin-navy: #1e1b4b;
+  --skin-accent: #ea580c;
+  --skin-tint: #eef2ff;
+  --skin-tint-strong: #e0e7ff;
+  --skin-border-soft: #c7d2fe;
+  --paper: #f1f2fb;
+  --paper-glow: #fcfcff;
+  --paper-surface: #f8f9ff;
+  --paper-card: rgba(255, 255, 255, 0.8);
+  --paper-soft: #eceffd;
+  --paper-muted: #e2e6fb;
+  --paper-active: #dce1fa;
+  --ink: #1e1b4b;
+  --ink-muted: #54527a;
+  --orange: #3730a3;
+  --orange-deep: #312e81;
+  --sage: #4338ca;
+  --sage-deep: #1e1b4b;
+  --sage-soft: rgba(55, 48, 163, 0.1);
+  --border-warm: #d6daf5;
+  --border-strong: #c2c8f0;
+  --btn-bg: #3730a3;
+  --btn-hover: #1e1b4b;
+  --btn-shadow: rgba(55, 48, 163, 0.2);
+}
+
+html[data-skin="teal"] {
+  --skin-primary: #047857;
+  --skin-navy: #064e3b;
+  --skin-accent: #2563eb;
+  --skin-tint: #ecfdf5;
+  --skin-tint-strong: #d1fae5;
+  --skin-border-soft: #a7f3d0;
+  --paper: #edf7f3;
+  --paper-glow: #fafefc;
+  --paper-surface: #f5fcf9;
+  --paper-card: rgba(255, 255, 255, 0.8);
+  --paper-soft: #e6f5ee;
+  --paper-muted: #d8efe5;
+  --paper-active: #ceebd9;
+  --ink: #064e3b;
+  --ink-muted: #3d6b5e;
+  --orange: #047857;
+  --orange-deep: #065f46;
+  --sage: #0f766e;
+  --sage-deep: #064e3b;
+  --sage-soft: rgba(4, 120, 87, 0.1);
+  --border-warm: #cce8dc;
+  --border-strong: #b0dccb;
+  --btn-bg: #047857;
+  --btn-hover: #064e3b;
+  --btn-shadow: rgba(4, 120, 87, 0.2);
+}
+
+/* Bind surfaces, typography & interactive accents cleanly to active skin tokens */
+body {
+  background: radial-gradient(ellipse at 50% 44%, var(--paper-glow) 0, var(--paper) 76%);
+  color: var(--ink);
+}
+
+.site-header {
+  z-index: 40;
+}
+
+.header-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  z-index: 50;
+}
+
+.header-note {
+  color: var(--ink-muted);
+}
+
+.header-note::before {
+  background: var(--orange);
+  opacity: 0.65;
+}
+
+.menu-link,
+.arrow-button {
+  border-color: var(--border-strong);
+  color: var(--skin-primary);
+}
+
+.menu-link:hover,
+.arrow-button:hover {
+  background: var(--btn-bg);
+  border-color: var(--btn-bg);
+  color: #ffffff;
+}
+
+.eyebrow,
+.detail-kicker,
+.blog-card-cat,
+.catalog-card-cat,
+.commitment-num {
+  color: var(--skin-primary);
+}
+
+.eyebrow::before,
+.eyebrow::after {
+  background: var(--border-strong);
+}
+
+.table-caption,
+.orbit-hint,
+.description,
+.preparation,
+.ingredient-tags span,
+.menu-heading h2,
+.menu-counter,
+.detail-copy,
+.detail-facts small,
+.detail-price-label,
+.page-lead,
+.blog-card-excerpt,
+.catalog-card-desc,
+.catalog-card-meta,
+.footer-brand-desc,
+.footer-col li,
+.footer-bottom {
+  color: var(--ink-muted);
+}
+
+.table-caption b,
+.menu-heading h2 b,
+.dish-card strong,
+.detail-panel h2,
+.section-header h2,
+.blog-card-title,
+.catalog-card-title,
+.commitment-card h3,
+.footer-col h3 {
+  color: var(--ink);
+}
+
+.meta-divider,
+.ingredient-tags span + span {
+  border-color: var(--border-strong);
+}
+
+.meta-divider {
+  background: var(--border-strong);
+}
+
+.price,
+.detail-price,
+.catalog-card-price,
+.dish-single-price {
+  color: var(--skin-primary);
+}
+
+.card-price {
+  color: var(--skin-primary);
+  font-weight: 600;
+}
+
+.dish-card {
+  border-color: var(--border-warm);
+  background: var(--paper-card);
+}
+
+.dish-card:hover {
+  border-color: var(--skin-primary);
+  background: var(--paper-surface);
+}
+
+.dish-card[aria-pressed="true"] {
+  border-color: var(--skin-primary);
+  background: var(--skin-tint);
+  box-shadow: 0 6px 18px var(--sage-soft);
+}
+
+.pager button {
+  background: var(--border-strong);
+}
+
+.pager button.active {
+  background: var(--skin-primary);
+}
+
+.plate-solid,
+.detail-panel,
+.drawer-panel {
+  background: var(--paper-surface);
+  border-color: var(--border-warm);
+}
+
+.dialog-close,
+.drawer-close {
+  border-color: var(--border-strong);
+  background: var(--paper-soft);
+  color: var(--skin-primary);
+}
+
+.dialog-close:hover,
+.drawer-close:hover {
+  background: var(--skin-navy);
+  border-color: var(--skin-navy);
+  color: #ffffff;
+}
+
+.detail-section,
+.detail-bottom,
+.drawer-head,
+.drawer-contact,
+.site-footer,
+.footer-bottom {
+  border-color: var(--border-warm);
+}
+
+.ingredient-item,
+#quick-order-box,
+.commitment-card,
+.blog-card,
+.catalog-card,
+.contact-info-card,
+.contact-form-card,
+.dish-detail-shell {
+  border-color: var(--border-warm);
+  background: var(--paper-surface);
+}
+
+.detail-facts div,
+.catering-banner {
+  background: var(--paper-soft);
+  border-color: var(--border-warm);
+}
+
+.ingredient-photo.is-fallback {
+  background: var(--skin-tint-strong);
+  color: var(--skin-primary);
+  border-color: var(--skin-border-soft);
+}
+
+.order-button {
+  background: var(--btn-bg);
+  border-color: var(--btn-bg);
+  color: #ffffff;
+}
+
+.order-button:hover {
+  background: var(--btn-hover);
+  border-color: var(--btn-hover);
+  box-shadow: 0 6px 16px var(--btn-shadow);
+}
+
+.secondary-button,
+.filter-pill {
+  border-color: var(--border-strong);
+  color: var(--ink);
+  background: var(--paper-surface);
+}
+
+.secondary-button:hover,
+.filter-pill:hover {
+  border-color: var(--skin-primary);
+  color: var(--skin-primary);
+  background: var(--skin-tint);
+}
+
+.filter-pill.is-active {
+  background: var(--btn-bg);
+  border-color: var(--btn-bg);
+  color: #ffffff;
+}
+
+.blog-card-link,
+.drawer-hotline,
+.drawer-zalo {
+  color: var(--skin-primary);
+}
+
+.drawer-nav a:hover {
+  background: var(--skin-tint);
+  color: var(--skin-primary);
+}
+
+.tad-product-thumb.is-active {
+  border-color: var(--skin-primary);
+}
+
+.site-footer {
+  background: var(--paper-soft);
+}
+
+/* Header 3-Dot Skin Picker Widget (matching tananhduong-web) */
+.tad-skin-picker {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.tad-skin-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid var(--border-strong);
+  cursor: pointer;
+  transition: background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.tad-skin-trigger:hover,
+.tad-skin-picker.is-open .tad-skin-trigger {
+  background: #ffffff;
+  border-color: var(--skin-primary);
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.1);
+}
+
+.tad-skin-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tad-skin-dots i {
+  display: block;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+
+.tad-skin-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 224px;
+  padding: 8px;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 18px 42px rgba(15, 23, 42, 0.16);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  z-index: 80;
+}
+
+.tad-skin-menu[hidden] {
+  display: none;
+}
+
+.tad-skin-menu button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 11px;
+  background: transparent;
+  color: #1e293b;
+  font-family: Be, Arial, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+.tad-skin-menu button:hover {
+  background: #f1f5f9;
+}
+
+.tad-skin-menu button.is-selected {
+  background: var(--skin-tint);
+  color: var(--skin-primary);
+  font-weight: 700;
+}
+
+.tad-skin-name {
+  flex: 1;
+}
+
+.tad-skin-check {
+  opacity: 0;
+  color: var(--skin-primary);
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.tad-skin-menu button.is-selected .tad-skin-check {
+  opacity: 1;
+}
+
+@media (max-width: 600px) {
+  .brand-logo {
+    max-width: 150px;
+    height: 44px;
+  }
+  .header-actions {
+    gap: 8px;
+  }
+  .tad-skin-trigger {
+    height: 38px;
+    padding: 0 10px;
+    border-radius: 10px;
+  }
+  .tad-skin-dots i {
+    width: 9px;
+    height: 9px;
+  }
+  .menu-link {
+    width: 38px;
+    height: 38px;
+  }
+}

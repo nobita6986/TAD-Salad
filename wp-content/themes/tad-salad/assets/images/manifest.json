@@ -93,6 +93,66 @@
       "source_title": "File:Salad with blackened salmon, watermelon radish, pine nuts, fennel crystals, etc - San Francisco, CA.jpg",
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Salad_with_blackened_salmon%2C_watermelon_radish%2C_pine_nuts%2C_fennel_crystals%2C_etc_-_San_Francisco%2C_CA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "license": "CC0"
+    },
+    "plate-13-tashkent.png": {
+      "slug": "salad-tashkent",
+      "title": "Salad Tashkent Thịt Bò & Củ Cải",
+      "source": "ai-studio-rendered-overhead",
+      "license": "TAD-Salad exclusive asset"
+    },
+    "plate-14-mimosa.png": {
+      "slug": "salad-mimosa",
+      "title": "Salad Mimosa Cá Biển & Trứng",
+      "source": "ai-studio-rendered-overhead",
+      "license": "TAD-Salad exclusive asset"
+    },
+    "plate-15-shuba.png": {
+      "slug": "salad-shuba",
+      "title": "Salad Shuba Củ Dền & Cá Trích",
+      "source": "ai-studio-rendered-overhead",
+      "license": "TAD-Salad exclusive asset"
+    },
+    "plate-16-bo-ap-chao.png": {
+      "slug": "salad-bo-ap-chao",
+      "title": "Salad Bò Áp Chảo Tiêu Đen",
+      "source": "ai-studio-rendered-overhead",
+      "license": "TAD-Salad exclusive asset"
+    },
+    "plate-17-uc-ga-sa-chanh.png": {
+      "slug": "salad-uc-ga-sa-chanh",
+      "title": "Salad Ức Gà Sả Chanh Gạo Lứt",
+      "source": "ai-studio-rendered-overhead",
+      "license": "TAD-Salad exclusive asset"
+    },
+    "plate-18-ca-thu-ngu-vi.png": {
+      "slug": "salad-ca-thu-ngu-vi",
+      "title": "Salad Cá Thu Nướng Ngũ Vị",
+      "source": "ai-studio-rendered-overhead",
+      "license": "TAD-Salad exclusive asset"
+    },
+    "plate-19-ca-ngu.png": {
+      "slug": "salad-ca-ngu-dia-trung-hai",
+      "title": "Salad Cá Ngừ Địa Trung Hải",
+      "source": "ai-studio-rendered-overhead",
+      "license": "TAD-Salad exclusive asset"
+    },
+    "plate-20-tom-chanh-day.png": {
+      "slug": "salad-tom-sot-chanh-day",
+      "title": "Salad Tôm Nướng Sốt Chanh Dây",
+      "source": "ai-studio-rendered-overhead",
+      "license": "TAD-Salad exclusive asset"
+    },
+    "plate-21-quinoa-luu-do.png": {
+      "slug": "salad-quinoa-luu-do",
+      "title": "Salad Quinoa & Lựu Đỏ Detox",
+      "source": "ai-studio-rendered-overhead",
+      "license": "TAD-Salad exclusive asset"
+    },
+    "plate-22-dau-hu-bap-cai.png": {
+      "slug": "salad-dau-hu-bap-cai-tim",
+      "title": "Salad Đậu Hũ Nướng & Bắp Cải Tím",
+      "source": "ai-studio-rendered-overhead",
+      "license": "TAD-Salad exclusive asset"
     }
   },
   "blog": {
@@ -157,6 +217,58 @@
       "source_title": "File:Avocado, Shrimp, and Mango Salad (16199246763).jpg",
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Avocado%2C_Shrimp%2C_and_Mango_Salad_%2816199246763%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
       "license": "CC BY-SA 2.0"
+    }
+  },
+  "plates_life": {
+    "plates-life/life-13-tashkent.jpg": {
+      "slug": "salad-tashkent",
+      "title": "Salad Tashkent Thịt Bò & Củ Cải — Ảnh thực tế",
+      "source": "ai-studio-rendered-overhead"
+    },
+    "plates-life/life-14-mimosa.jpg": {
+      "slug": "salad-mimosa",
+      "title": "Salad Mimosa Cá Biển & Trứng — Ảnh thực tế",
+      "source": "ai-studio-rendered-overhead"
+    },
+    "plates-life/life-15-shuba.jpg": {
+      "slug": "salad-shuba",
+      "title": "Salad Shuba Củ Dền & Cá Trích — Ảnh thực tế",
+      "source": "ai-studio-rendered-overhead"
+    },
+    "plates-life/life-16-bo-ap-chao.jpg": {
+      "slug": "salad-bo-ap-chao",
+      "title": "Salad Bò Áp Chảo Tiêu Đen — Ảnh thực tế",
+      "source": "ai-studio-rendered-overhead"
+    },
+    "plates-life/life-17-uc-ga-sa-chanh.jpg": {
+      "slug": "salad-uc-ga-sa-chanh",
+      "title": "Salad Ức Gà Sả Chanh Gạo Lứt — Ảnh thực tế",
+      "source": "ai-studio-rendered-overhead"
+    },
+    "plates-life/life-18-ca-thu-ngu-vi.jpg": {
+      "slug": "salad-ca-thu-ngu-vi",
+      "title": "Salad Cá Thu Nướng Ngũ Vị — Ảnh thực tế",
+      "source": "ai-studio-rendered-overhead"
+    },
+    "plates-life/life-19-ca-ngu.jpg": {
+      "slug": "salad-ca-ngu-dia-trung-hai",
+      "title": "Salad Cá Ngừ Địa Trung Hải — Ảnh thực tế",
+      "source": "ai-studio-rendered-overhead"
+    },
+    "plates-life/life-20-tom-chanh-day.jpg": {
+      "slug": "salad-tom-sot-chanh-day",
+      "title": "Salad Tôm Nướng Sốt Chanh Dây — Ảnh thực tế",
+      "source": "ai-studio-rendered-overhead"
+    },
+    "plates-life/life-21-quinoa-luu-do.jpg": {
+      "slug": "salad-quinoa-luu-do",
+      "title": "Salad Quinoa & Lựu Đỏ Detox — Ảnh thực tế",
+      "source": "ai-studio-rendered-overhead"
+    },
+    "plates-life/life-22-dau-hu-bap-cai.jpg": {
+      "slug": "salad-dau-hu-bap-cai-tim",
+      "title": "Salad Đậu Hũ Nướng & Bắp Cải Tím — Ảnh thực tế",
+      "source": "ai-studio-rendered-overhead"
     }
   }
 }

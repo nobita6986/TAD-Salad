@@ -50,7 +50,7 @@ if ( is_post_type_archive( 'tad_product' ) || is_tax( 'tad_product_cat' ) ) {
 									<span><?php echo esc_html( $dish['time'] ); ?></span>
 								</div>
 								<div class="catalog-card-footer">
-									<div class="catalog-card-price"><?php echo esc_html( tad_format_vnd( (int) $dish['price'] ) ); ?> <small>đ</small></div>
+									<div class="catalog-card-price"><?php echo esc_html( tad_get_price_label( $dish ) ); ?></div>
 									<a class="order-button" href="<?php echo esc_url( $dish['url'] ); ?>">Xem &amp; Đặt món</a>
 								</div>
 							</div>

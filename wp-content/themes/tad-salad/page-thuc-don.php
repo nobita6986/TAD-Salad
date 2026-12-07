@@ -25,7 +25,7 @@ $terms      = get_terms(
 	<section class="page-hero">
 		<div class="eyebrow">Thực đơn mỗi ngày</div>
 		<h1>Thực Đơn Salad &amp; Eat Clean</h1>
-		<p class="page-lead">Tuyển chọn 12 món Salad giảm cân, hải sản tươi, Salad Nga cổ điển và Eat Clean giàu đạm — chuẩn bị tươi mới mỗi sáng tại bếp An Thượng, Đà Nẵng.</p>
+		<p class="page-lead"><?php echo esc_html( sprintf( 'Tuyển chọn %d món Salad giảm cân, hải sản tươi, Salad Nga cổ điển và Eat Clean giàu đạm — chuẩn bị tươi mới mỗi sáng tại bếp An Thượng, Đà Nẵng.', count( $tad_dishes ) ) ); ?></p>
 	</section>
 
 	<section class="catalog-section" aria-label="Lọc danh mục thực đơn">
@@ -58,13 +58,13 @@ $terms      = get_terms(
 							<span><?php echo esc_html( $dish['time'] ); ?></span>
 						</div>
 						<div class="catalog-card-footer">
-							<div class="catalog-card-price"><?php echo esc_html( tad_format_vnd( (int) $dish['price'] ) ); ?> <small>đ</small></div>
+							<div class="catalog-card-price"><?php echo esc_html( tad_get_price_label( $dish ) ); ?></div>
 							<button
 								type="button"
 								class="order-button catalog-order-btn"
 								data-dish-id="<?php echo esc_attr( (string) $dish['id'] ); ?>"
 								data-dish-name="<?php echo esc_attr( $dish['name'] ); ?>"
-								data-dish-price="<?php echo esc_attr( (string) $dish['price'] ); ?>"
+								data-dish-price="<?php echo esc_attr( tad_get_price_label( $dish ) ); ?>"
 							>
 								Đặt nhanh
 							</button>

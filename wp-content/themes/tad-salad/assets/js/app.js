@@ -5,6 +5,15 @@
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const currencyFormatter = new Intl.NumberFormat("vi-VN");
   const formatPrice = (n) => currencyFormatter.format(Number(n) || 0);
+  const formatDishPrice = (d) => {
+    const raw = String(d?.priceDisplay ?? "").trim();
+    if (!raw || /liên\s*hệ/i.test(raw)) return "Liên hệ";
+    const num = Number(d?.price);
+    if (Number.isFinite(num) && num > 0 && /^\d+$/.test(raw)) {
+      return `${formatPrice(num)} đ`;
+    }
+    return raw;
+  };
 
   document.addEventListener(
     "pointerdown",
@@ -25,6 +34,94 @@
   );
 
   /* ========================================================================
+     0. 5-Palette UI Skin Switcher (matching tananhduong-web)
+     ======================================================================== */
+  const SKIN_META_COLORS = {
+    tad: "#f5f1e8",
+    ocean: "#eff6fb",
+    charcoal: "#f3f1ed",
+    royal: "#f1f2fb",
+    teal: "#edf7f3",
+  };
+  let closeSkinMenuFn = null;
+
+  function initSkinSwitcher() {
+    const SKIN_KEY = "tad_salad_skin";
+    const skinPicker = document.getElementById("tad-skin-picker");
+    const skinTrigger = document.getElementById("tad-skin-trigger");
+    const skinMenu = document.getElementById("tad-skin-menu");
+    const skinActiveDots = document.getElementById("tad-skin-active-dots");
+    if (!skinPicker || !skinTrigger || !skinMenu) return;
+
+    const skinOpts = [...skinMenu.querySelectorAll("[data-skin-opt]")];
+    const themeMeta = document.querySelector('meta[name="theme-color"]');
+
+    const applySkin = (skin, save = true) => {
+      const valid = skinOpts.some((b) => b.dataset.skinOpt === skin) ? skin : "tad";
+      document.documentElement.setAttribute("data-skin", valid);
+      if (themeMeta && SKIN_META_COLORS[valid]) {
+        themeMeta.setAttribute("content", SKIN_META_COLORS[valid]);
+      }
+      if (save) {
+        try {
+          localStorage.setItem(SKIN_KEY, valid);
+          localStorage.setItem("tad_theme_skin", valid);
+        } catch (e) {}
+      }
+      skinOpts.forEach((btn) => {
+        const active = btn.dataset.skinOpt === valid;
+        btn.setAttribute("aria-checked", String(active));
+        btn.classList.toggle("is-selected", active);
+        if (active && skinActiveDots) {
+          const dots = btn.querySelector(".tad-skin-dots");
+          if (dots) skinActiveDots.innerHTML = dots.innerHTML;
+        }
+      });
+    };
+
+    const savedSkin = (() => {
+      try {
+        return localStorage.getItem(SKIN_KEY) || localStorage.getItem("tad_theme_skin") || "tad";
+      } catch (e) {
+        return "tad";
+      }
+    })();
+    applySkin(savedSkin, false);
+
+    const setSkinMenu = (open) => {
+      skinMenu.hidden = !open;
+      skinTrigger.setAttribute("aria-expanded", String(open));
+      skinPicker.classList.toggle("is-open", open);
+    };
+    closeSkinMenuFn = () => setSkinMenu(false);
+
+    skinTrigger.addEventListener("click", (e) => {
+      e.stopPropagation();
+      setSkinMenu(skinMenu.hidden);
+    });
+
+    skinOpts.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        applySkin(btn.dataset.skinOpt, true);
+        setSkinMenu(false);
+      });
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!skinMenu.hidden && !skinPicker.contains(e.target)) {
+        setSkinMenu(false);
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !skinMenu.hidden) {
+        setSkinMenu(false);
+        skinTrigger.focus();
+      }
+    });
+  }
+
+  /* ========================================================================
      1. Slide-out Navigation Drawer (#site-drawer)
      ======================================================================== */
   function initDrawer() {
@@ -39,6 +136,7 @@
 
     function openDrawer(e) {
       if (e) e.preventDefault();
+      if (typeof closeSkinMenuFn === "function") closeSkinMenuFn();
       if (closeTimer) {
         clearTimeout(closeTimer);
         closeTimer = null;
@@ -268,8 +366,9 @@
         b.className = "dish-card";
         b.type = "button";
         b.dataset.index = String(index);
+        const priceText = formatDishPrice(d);
         b.setAttribute("aria-pressed", String(index === selectedDishIndex));
-        b.setAttribute("aria-label", `${d.name}, ${formatPrice(d.price)} đồng`);
+        b.setAttribute("aria-label", `${d.name}, ${priceText}`);
 
         const img = document.createElement("img");
         img.src = d.image;
@@ -281,7 +380,7 @@
         titleEl.textContent = d.name;
         const priceEl = document.createElement("span");
         priceEl.className = "card-price";
-        priceEl.textContent = `${formatPrice(d.price)} đ`;
+        priceEl.textContent = priceText;
         textWrap.append(titleEl, priceEl);
 
         b.append(img, textWrap);
@@ -423,7 +522,7 @@
       if (nameEl) nameEl.textContent = d.name || "";
       if (catEl) catEl.textContent = d.category || "";
       if (descEl) descEl.textContent = d.description || "";
-      if (priceEl) priceEl.innerHTML = `${formatPrice(d.price)} <small>đ</small>`;
+      if (priceEl) priceEl.textContent = formatDishPrice(d);
       if (timeEl) timeEl.textContent = d.time || "";
       if (calEl) {
         const metaParts = [d.calories, d.serving].filter(Boolean);
@@ -519,7 +618,7 @@
         mCal.textContent = calText || "1 phần tươi mới";
       }
       if (mServing) mServing.textContent = d.serving || "1 người thưởng thức";
-      if (mPrice) mPrice.innerHTML = `${formatPrice(d.price)} <small>đ</small>`;
+      if (mPrice) mPrice.textContent = formatDishPrice(d);
 
       if (mIng) {
         const ingList = Array.isArray(d.ingredients) ? d.ingredients : [];
@@ -983,8 +1082,9 @@
           if (dialogTitle && dishName) {
             dialogTitle.textContent = dishName;
           }
-          if (dialogPrice && dishPrice) {
-            dialogPrice.textContent = `Giá tham khảo: ${formatPrice(dishPrice)} đ / phần`;
+          if (dialogPrice) {
+            const label = !dishPrice || /liên\s*hệ/i.test(dishPrice) ? "Liên hệ" : dishPrice;
+            dialogPrice.textContent = `Giá tham khảo: ${label}`;
           }
           if (feedbackEl) {
             feedbackEl.hidden = true;
@@ -1047,6 +1147,7 @@
     });
   }
 
+  initSkinSwitcher();
   initDrawer();
   initRotatingTable();
   initCatalogPage();

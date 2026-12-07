@@ -65,6 +65,17 @@ function tad_get_brand_logo_url(): string {
 }
 
 /**
+ * Return clean price display string for a dish (`Liên hệ` when no numeric price).
+ */
+function tad_get_price_label( array $dish ): string {
+	$display = trim( (string) ( $dish['priceDisplay'] ?? '' ) );
+	if ( '' === $display || preg_match( '/liên\s*hệ/iu', $display ) ) {
+		return 'Liên hệ';
+	}
+	return $display;
+}
+
+/**
  * Format integer VND price for Vietnamese display.
  */
 function tad_format_vnd( int $amount ): string {
@@ -185,6 +196,19 @@ function tad_map_feature_to_ingredient( string $feature ): array {
 		'đồ chua'     => 19,
 		'dưa chua'    => 19,
 		'củ quả ngâm' => 19,
+		'củ cải'      => 19,
+		'rocket'      => 12,
+		'cải bó xôi'  => 12,
+		'bắp cải'     => 12,
+		'đậu cove'    => 5,
+		'đậu que'     => 5,
+		'khoai lang'  => 6,
+		'quinoa'      => 3,
+		'diêm mạch'   => 3,
+		'hạnh nhân'   => 15,
+		'mè rang'     => 15,
+		'chanh dây'   => 16,
+		'thì là'      => 13,
 	);
 
 	$matched_cell = null;
@@ -209,11 +233,8 @@ function tad_get_dish_data( WP_Post $post ): array {
 
 	$price_display_raw = trim( (string) get_post_meta( $post_id, '_tad_price_display', true ) );
 	$price_unit        = tad_decode_text( trim( (string) get_post_meta( $post_id, '_tad_price_unit', true ) ) );
-	$price             = tad_parse_price_vnd( $price_display_raw );
-	if ( $price <= 0 ) {
-		$legacy_price = (int) get_post_meta( $post_id, '_tad_price', true );
-		$price        = $legacy_price > 0 ? $legacy_price : 89000;
-	}
+	$price_display     = '' !== $price_display_raw ? tad_decode_text( $price_display_raw ) : 'Liên hệ';
+	$price             = tad_parse_price_vnd( $price_display );
 
 	$time     = tad_decode_text( trim( (string) get_post_meta( $post_id, '_tad_spec_1', true ) ) );
 	$calories = tad_decode_text( trim( (string) get_post_meta( $post_id, '_tad_spec_2', true ) ) );
@@ -316,7 +337,7 @@ function tad_get_dish_data( WP_Post $post ): array {
 		'catSlug'      => $cat_slug,
 		'catName'      => $cat_name,
 		'price'        => $price,
-		'priceDisplay' => '' !== $price_display_raw ? tad_decode_text( $price_display_raw ) : ( tad_format_vnd( $price ) . ' đ' ),
+		'priceDisplay' => $price_display,
 		'unit'         => $price_unit,
 		'time'         => '' !== $time ? $time : '10–15 phút',
 		'calories'     => '' !== $calories ? $calories : '320 kcal',

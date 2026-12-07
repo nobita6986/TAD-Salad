@@ -440,7 +440,7 @@ def generate_theme_screenshot() -> None:
     draw.text((660, 140), "DETOX DELISH EXPRESS · ĐÀ NẴNG", font=f_eyebrow, fill=(61, 107, 75))
     draw.text((660, 174), "Salad Giảm Cân", font=f_title, fill=(48, 55, 47))
     draw.text((660, 218), "& Eat Clean Tươi Mỗi Ngày", font=f_title, fill=(48, 55, 47))
-    draw.text((660, 274), "12 công thức salad tươi giòn · Giao nhanh 30 phút", font=f_sub, fill=(108, 114, 103))
+    draw.text((660, 274), "22 công thức salad tươi giòn · Giao nhanh 30 phút", font=f_sub, fill=(108, 114, 103))
 
     card_plates = [
         ("plate-05-ca-hoi-ap-chao.png", "Cá Hồi Áp Chảo", (660, 355)),

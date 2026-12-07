@@ -51,7 +51,7 @@ $blog_posts = get_posts(
 		<h1 id="dish-name"><?php echo $first_dish ? esc_html( $first_dish['name'] ) : 'TAD Salad'; ?></h1>
 		<p class="description" id="description"><?php echo $first_dish ? esc_html( $first_dish['description'] ) : ''; ?></p>
 		<div class="dish-meta">
-			<span class="price" id="price"><?php echo $first_dish ? esc_html( tad_format_vnd( (int) $first_dish['price'] ) ) . ' <small>đ</small>' : ''; ?></span>
+			<span class="price" id="price"><?php echo $first_dish ? esc_html( tad_get_price_label( $first_dish ) ) : 'Liên hệ'; ?></span>
 			<span class="meta-divider"></span>
 			<span class="preparation">
 				<img class="icon" src="<?php echo esc_url( $tad_theme_uri . '/assets/icons/clock.svg' ); ?>" alt="" aria-hidden="true" />
@@ -74,7 +74,7 @@ $blog_posts = get_posts(
 	<section class="menu-section" id="thuc-don" aria-label="Chọn món ăn">
 		<div class="menu-heading">
 			<h2>Hôm nay, bạn muốn <b>thưởng thức gì?</b></h2>
-			<span class="menu-counter" id="counter" aria-live="polite">TRANG 01 / 03</span>
+			<span class="menu-counter" id="counter" aria-live="polite"><?php echo esc_html( sprintf( 'TRANG 01 / %02d', max( 1, (int) ceil( count( $tad_dishes ) / 4 ) ) ) ); ?></span>
 		</div>
 		<div class="carousel">
 			<button class="arrow-button" id="previous" type="button" aria-label="Trang menu trước">
@@ -145,8 +145,8 @@ $blog_posts = get_posts(
 		</div>
 		<div class="detail-bottom">
 			<div>
-				<span class="detail-price-label">Giá / phần</span>
-				<div class="detail-price" id="modal-price"></div>
+				<span class="detail-price-label">Giá tham khảo</span>
+				<div class="detail-price" id="modal-price">Liên hệ</div>
 			</div>
 			<button type="button" class="order-button" id="order-dish" aria-expanded="false" aria-controls="quick-order-box">
 				<img class="icon" src="<?php echo esc_url( $tad_theme_uri . '/assets/icons/shopping-bag.svg' ); ?>" alt="" aria-hidden="true" />Đặt hàng

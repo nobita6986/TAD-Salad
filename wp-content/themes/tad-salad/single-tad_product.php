@@ -62,8 +62,8 @@ while ( have_posts() ) :
 				<p class="detail-copy"><?php echo esc_html( $dish['description'] ); ?></p>
 
 				<div class="dish-single-price">
-					<?php echo esc_html( tad_format_vnd( (int) $dish['price'] ) ); ?>
-					<small>đ / <?php echo esc_html( $dish['serving'] ); ?></small>
+					<?php echo esc_html( tad_get_price_label( $dish ) ); ?>
+					<small>· <?php echo esc_html( $dish['serving'] ); ?></small>
 				</div>
 				<p class="dish-location-note">📍 <?php echo esc_html( $dish['location'] ); ?></p>
 
